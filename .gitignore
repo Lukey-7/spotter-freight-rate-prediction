@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*.docx
+freight-rate-ml-assessment-1-.pdf
+
+# Spotter assessment data is not redistributed; copy it into data/ (see README)
+data/train_test.csv
+data/validation.csv
+data/validation_predictions_template.csv
+# Personal presentation notes
+LOOM_NOTES.md

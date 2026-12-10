@@ -1,0 +1,158 @@
+{
+  "n_train": 48000,
+  "n_valid": 12000,
+  "train_dates": [
+    "2025-01-01",
+    "2025-10-31"
+  ],
+  "valid_dates": [
+    "2025-11-01",
+    "2025-12-31"
+  ],
+  "missing_train": {
+    "weight": 300,
+    "market_index": 374
+  },
+  "missing_valid": {
+    "weight": 165,
+    "market_index": 249
+  },
+  "december_columns": [
+    "pickup",
+    "delivery",
+    "distance",
+    "equipment",
+    "weight",
+    "date",
+    "predicted_rate"
+  ],
+  "duplicate_load_ids": 0,
+  "duplicate_rows_excluding_id": 0,
+  "n_cities_train": 64,
+  "n_cities_valid": 72,
+  "unseen_cities_in_valid": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "valid_rows_with_unseen_city": 0.12058333333333333,
+  "valid_rows_lane_seen": 0.87825,
+  "cities_with_multiple_coords": 0,
+  "coord_examples": {
+    "Los Angeles": [
+      28.57,
+      -116.7
+    ],
+    "Phoenix": [
+      28.76,
+      -115.88
+    ],
+    "Boston": [
+      39.27,
+      -69.5
+    ],
+    "Providence": [
+      37.37,
+      -69.5
+    ],
+    "Laredo": [
+      25.5,
+      -97.23
+    ]
+  },
+  "distance_over_haversine_median": 1.1822307771142353,
+  "distance_over_haversine_max": 9.634919321978144,
+  "distance_min_value": 70.0,
+  "rows_at_distance_floor": 48,
+  "distance_within_lane_rel_std_%": 2.222087458883351,
+  "weight_negative": 292,
+  "weight_at_cap_47500": 1191,
+  "weight_negative_valid": 145,
+  "posted_rate_min_max": [
+    57.22,
+    25533.0
+  ],
+  "rpm_quantiles": {
+    "0.001": 0.437,
+    "0.01": 1.674,
+    "0.5": 2.145,
+    "0.99": 3.177,
+    "0.999": 10.069
+  },
+  "share_within_20pct_of_lane_reference": 0.9796041666666667,
+  "rows_without_lane_reference": 307,
+  "rows_in_gap_0.6_0.8_or_1.2_2.0": 0,
+  "label_outliers": 672,
+  "label_outliers_low": 335,
+  "label_outliers_high": 337,
+  "rpm_by_equipment": {
+    "Dry Van": 2.046,
+    "Flatbed": 2.22,
+    "Reefer": 2.312
+  },
+  "corr_rate_distance": 0.9085191518300776,
+  "quote_signal_corr_with_rpm_by_month": {
+    "1": 0.996,
+    "2": 0.996,
+    "3": 0.988,
+    "4": -0.993,
+    "5": -0.887,
+    "6": 0.993,
+    "7": -0.98,
+    "8": -0.02,
+    "9": 0.997,
+    "10": -0.994
+  },
+  "quote_signal_within_2pct_of_rpm_by_month": {
+    "1": 0.939,
+    "2": 0.939,
+    "3": 0.946,
+    "4": 0.072,
+    "5": 0.07,
+    "6": 0.955,
+    "7": 0.067,
+    "8": 0.1,
+    "9": 0.948,
+    "10": 0.07
+  },
+  "quote_signal_corr_with_lane_rpm_Nov": 0.0,
+  "quote_signal_corr_with_lane_rpm_Dec": -0.014,
+  "quote_signal_corr_with_lane_rpm_Oct": -0.963,
+  "quote_signal_corr_with_lane_rpm_Sep": 0.965,
+  "market_index_within_day_std": 0.024939138977890886,
+  "market_index_between_day_std": 0.1665244260476778,
+  "market_index_mean_train": 1.0833867156595136,
+  "market_index_mean_valid": 0.9269130491022041,
+  "market_index_weekday_effect": {
+    "0": -0.084,
+    "1": -0.01,
+    "2": 0.07,
+    "3": 0.1,
+    "4": 0.052,
+    "5": -0.035,
+    "6": -0.095
+  },
+  "within_lane_coefficients": {
+    "market_index (log-rpm per 1.0)": 0.1312,
+    "weight (log-rpm per 10,000 lb)": 0.0298,
+    "log_distance (within lane)": -0.1363
+  },
+  "monthly_residual_%_no_trend": {
+    "1": -2.49,
+    "2": -2.12,
+    "3": -0.23,
+    "4": -1.2,
+    "5": -0.37,
+    "6": 1.62,
+    "7": 0.29,
+    "8": 0.25,
+    "9": 2.23,
+    "10": 1.95
+  },
+  "implied_trend_%_per_month": 0.64
+}

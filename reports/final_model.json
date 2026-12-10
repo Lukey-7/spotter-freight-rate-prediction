@@ -1,0 +1,193 @@
+{
+  "trend_slope_log_per_month": 0.006387417171033647,
+  "trend_%_per_month": 0.6407860223014428,
+  "n_training_rows": 47328,
+  "feature_importance_gain_share": {
+    "lane_lrpm": 0.6813,
+    "distance": 0.1559,
+    "market_index": 0.0438,
+    "weight": 0.0438,
+    "equipment": 0.028,
+    "origin_lrpm": 0.0189,
+    "dest_lrpm": 0.0141,
+    "delivery_lat": 0.0024,
+    "pickup_lat": 0.002,
+    "equip_lrpm": 0.002,
+    "delivery_lon": 0.0017,
+    "pickup_lon": 0.0016,
+    "origin_n": 0.0013,
+    "dest_n": 0.0013,
+    "lane_n": 0.0009,
+    "day_of_week": 0.0007,
+    "equip_n": 0.0003,
+    "weight_missing": 0.0,
+    "market_index_missing": 0.0
+  },
+  "validation_prediction_summary": {
+    "count": 12000.0,
+    "mean": 2385.26,
+    "std": 1374.49,
+    "min": 183.57,
+    "25%": 1290.58,
+    "50%": 2062.06,
+    "75%": 3396.97,
+    "max": 6882.66
+  },
+  "december": [
+    {
+      "date": "2025-12-01",
+      "predicted_rate": 836.67,
+      "market_index_used": 0.8349
+    },
+    {
+      "date": "2025-12-02",
+      "predicted_rate": 841.57,
+      "market_index_used": 0.9147
+    },
+    {
+      "date": "2025-12-03",
+      "predicted_rate": 853.34,
+      "market_index_used": 0.9941
+    },
+    {
+      "date": "2025-12-04",
+      "predicted_rate": 854.23,
+      "market_index_used": 1.024
+    },
+    {
+      "date": "2025-12-05",
+      "predicted_rate": 848.65,
+      "market_index_used": 0.9751
+    },
+    {
+      "date": "2025-12-06",
+      "predicted_rate": 841.71,
+      "market_index_used": 0.8892
+    },
+    {
+      "date": "2025-12-07",
+      "predicted_rate": 836.65,
+      "market_index_used": 0.8306
+    },
+    {
+      "date": "2025-12-08",
+      "predicted_rate": 837.9,
+      "market_index_used": 0.8401
+    },
+    {
+      "date": "2025-12-09",
+      "predicted_rate": 842.95,
+      "market_index_used": 0.9173
+    },
+    {
+      "date": "2025-12-10",
+      "predicted_rate": 854.76,
+      "market_index_used": 0.9989
+    },
+    {
+      "date": "2025-12-11",
+      "predicted_rate": 855.49,
+      "market_index_used": 1.0272
+    },
+    {
+      "date": "2025-12-12",
+      "predicted_rate": 849.55,
+      "market_index_used": 0.9814
+    },
+    {
+      "date": "2025-12-13",
+      "predicted_rate": 843.06,
+      "market_index_used": 0.8966
+    },
+    {
+      "date": "2025-12-14",
+      "predicted_rate": 838.27,
+      "market_index_used": 0.8382
+    },
+    {
+      "date": "2025-12-15",
+      "predicted_rate": 839.23,
+      "market_index_used": 0.8478
+    },
+    {
+      "date": "2025-12-16",
+      "predicted_rate": 844.73,
+      "market_index_used": 0.9242
+    },
+    {
+      "date": "2025-12-17",
+      "predicted_rate": 856.19,
+      "market_index_used": 1.0021
+    },
+    {
+      "date": "2025-12-18",
+      "predicted_rate": 857.02,
+      "market_index_used": 1.034
+    },
+    {
+      "date": "2025-12-19",
+      "predicted_rate": 852.07,
+      "market_index_used": 0.9887
+    },
+    {
+      "date": "2025-12-20",
+      "predicted_rate": 844.3,
+      "market_index_used": 0.9018
+    },
+    {
+      "date": "2025-12-21",
+      "predicted_rate": 839.61,
+      "market_index_used": 0.8441
+    },
+    {
+      "date": "2025-12-22",
+      "predicted_rate": 840.47,
+      "market_index_used": 0.8599
+    },
+    {
+      "date": "2025-12-23",
+      "predicted_rate": 846.29,
+      "market_index_used": 0.9304
+    },
+    {
+      "date": "2025-12-24",
+      "predicted_rate": 857.92,
+      "market_index_used": 1.0147
+    },
+    {
+      "date": "2025-12-25",
+      "predicted_rate": 858.28,
+      "market_index_used": 1.0445
+    },
+    {
+      "date": "2025-12-26",
+      "predicted_rate": 857.85,
+      "market_index_used": 0.9972
+    },
+    {
+      "date": "2025-12-27",
+      "predicted_rate": 845.35,
+      "market_index_used": 0.9145
+    },
+    {
+      "date": "2025-12-28",
+      "predicted_rate": 840.84,
+      "market_index_used": 0.858
+    },
+    {
+      "date": "2025-12-29",
+      "predicted_rate": 842.61,
+      "market_index_used": 0.8696
+    },
+    {
+      "date": "2025-12-30",
+      "predicted_rate": 847.63,
+      "market_index_used": 0.944
+    },
+    {
+      "date": "2025-12-31",
+      "predicted_rate": 859.09,
+      "market_index_used": 1.0273
+    }
+  ]
+}
